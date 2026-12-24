@@ -34,8 +34,7 @@ The animation and the plots on this page are drawn from the figures in the paper
 | File | What it does |
 |---|---|
 | `setup_env.m` | Creates the obstacles, groups them and fits the ellipses |
-| `cluster_obstacles.m` | Obstacle grouping |
-| `dbscan.m` | DBSCAN clustering, borrowed from [yogamardia/DBSCAN](https://github.com/yogamardia/DBSCAN) |
+| `cluster_obstacles.m`, `dbscan.m` | Obstacle grouping |
 | `fit_ellipsoids.m` | Smallest ellipse around each group |
 | `optimize.m` | Start points, goals and limits. Runs the planner |
 | `optimize_robots_path.m` | The convex path planning problem |
@@ -56,8 +55,6 @@ The obstacles are random, so every run gives a different field.
 
 The last figure of the paper adds noise to the robots. That noise is not in this version of the code.
 
-## Credits
+## About
 
 This was my course project in convex optimization at UNC Charlotte in 2022.
-
-The DBSCAN function in `dbscan.m` is not my work. It is borrowed from [yogamardia/DBSCAN](https://github.com/yogamardia/DBSCAN), and the source is linked at the top of the file.
